@@ -1,0 +1,4 @@
+name,age,email,salary,reason
+Janu,,janu@email,60000,age_required;email_regex_invalid
+Bunny,30,bunty@invalid,abc,salary_type_error;email_regex_invalid
+Kankshitha,-5,apple@test.com,75000,age_out_of_range

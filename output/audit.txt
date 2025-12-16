@@ -1,0 +1,12 @@
+=== CSV VALIDATION AUDIT ===
+Timestamp: 2025-12-16T15:27:48.807082600
+File: sample-data/raw.csv
+Schema: sample-data/schema.json
+Total: 4 | Valid: 1 | Rejected: 3
+Validation Rate: 25.0%
+
+=== ERRORS BY TYPE ===
+age_out_of_range: 1
+email_regex_invalid: 2
+age_required: 1
+salary_type_error: 1
